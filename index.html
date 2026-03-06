@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 训练师 | 个人展示</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入苹方字体或其他系统字体优化 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <!-- 移除 Three.js -->
+</head>
+<body>
+    <!-- 背景网格 -->
+    <div class="grid-background">
+        <div class="grid-lines-h"></div>
+        <div class="grid-lines-v"></div>
+    </div>
+    
+    <!-- 鼠标聚光灯效果 -->
+    <div id="cursor-spotlight"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">CAROL.AI</a>
+            <ul class="nav-links">
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#reports">REPORTS</a></li>
+                <li><a href="#life">LIFE</a></li>
+                <li><a href="#contact" class="btn-outlined">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="hero">
+        <div class="hero-grid">
+            <div class="hero-text-wrapper">
+                <p class="subtitle">AI TRAINER & OPTIMIZER</p>
+                <h1 class="glitch-text" data-text="INTELLIGENCE">INTELLIGENCE</h1>
+                <h1 class="glitch-text offset-h1" data-text="REFINED">REFINED</h1>
+                <div class="hero-desc-box">
+                    <p class="description">
+                        专注于大模型评测与优化的 AI 训练师。<br>
+                        通过精细的数据清洗、Prompt 工程与 RLHF 反馈，<br>
+                        构建逻辑更严密、更安全的智能体。
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn-arrow">VIEW WORKS <span>&nearr;</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-mask">
+                    <img src="assert/carol.jpg" alt="Carol - AI Trainer">
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="image-decoration">
+                    <span>DATA</span>
+                    <span>LOGIC</span>
+                    <span>SAFETY</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 项目经历 -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>精选项目</h2>
+                <p>在实际场景中训练与调优 AI 模型的经验展示。</p>
+            </div>
+            <div class="grid-layout">
+                <!-- 项目卡片 1 -->
+                <div class="card project-card">
+                    <div class="card-image project-1" style="background-image: url('assert/1.jpg');"></div>
+                    <div class="card-content">
+                        <h3>通用大模型对话质量评估</h3>
+                        <p>针对开源模型（如 Llama 2）进行多轮对话测试，设计了包含 500+ 测试用例的评估集，涵盖逻辑推理、代码生成与安全性检测。</p>
+                        <div class="tags">
+                            <span>SFT</span>
+                            <span>RLHF</span>
+                            <span>评测集构建</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目卡片 2 -->
+                <div class="card project-card">
+                    <div class="card-image project-2" style="background-image: url('assert/2.jpg');"></div>
+                    <div class="card-content">
+                        <h3>特定领域知识库清洗</h3>
+                        <p>负责医疗/法律领域的原始数据清洗与标注，制定了严格的数据质量标准，提升了模型在特定领域的回答准确率。</p>
+                        <div class="tags">
+                            <span>数据清洗</span>
+                            <span>知识图谱</span>
+                            <span>质量控制</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 评测报告 -->
+    <section id="reports" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>评测报告</h2>
+                <p>深入分析模型表现，发现问题并提出优化建议。</p>
+            </div>
+            <div class="report-list">
+                <!-- 报告条目 1 -->
+                <article class="report-item">
+                    <div class="report-date">2025.10</div>
+                    <div class="report-info">
+                        <h3>关于某代码生成模型的幻觉问题分析</h3>
+                        <p>分析了模型在处理未定义函数时的“编造”倾向，并提出了基于 RAG (检索增强生成) 的改进建议。</p>
+                        <a href="#" class="read-more">阅读详细报告 &rarr;</a>
+                    </div>
+                </article>
+                <!-- 报告条目 2 -->
+                <article class="report-item">
+                    <div class="report-date">2025.06</div>
+                    <div class="report-info">
+                        <h3>多语言翻译模型的文化偏见评测</h3>
+                        <p>通过构建跨文化语料库，通过对比实验揭示了模型在特定俚语翻译上的偏差。</p>
+                        <a href="#" class="read-more">阅读详细报告 &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 生活与爱好 -->
+    <section id="life" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>生活中的我</h2>
+                <p>除了 AI，我也热爱生活，保持好奇心。</p>
+            </div>
+            <div class="grid-layout three-cols">
+                <!-- 爱好 1 -->
+                <a href="photography.html" class="card hobby-card">
+                    <div class="hobby-icon">📷</div>
+                    <h3>摄影</h3>
+                    <p>用镜头捕捉生活中的光影变幻。在数据的理性世界之外，摄影是我保持感性、发现美的窗口。</p>
+                </a>
+                <!-- 爱好 2 -->
+                <a href="cats.html" class="card hobby-card">
+                    <div class="hobby-icon">🐱</div>
+                    <h3>吸猫达人</h3>
+                    <p>家有两只可爱的喵星人，它们慵懒的呼噜声是我工作后最好的治愈剂，也让我学会了更细腻的观察力。</p>
+                </a>
+                <!-- 爱好 3 -->
+                <a href="crafts.html" class="card hobby-card">
+                    <div class="hobby-icon">🧶</div>
+                    <h3>手工制作</h3>
+                    <p>从羊毛毡到粘土模型，享受从零到一的创造过程。这不仅是解压，更锻炼了我对细节的极致追求。</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h2>期待与您共事</h2>
+                    <p>如果您正在寻找一位细致、逻辑严密且充满热情的 AI 训练师，请随时联系我。</p>
+                </div>
+                <div class="footer-right">
+                    <div class="social-links">
+                        <a href="https://www.xiaohongshu.com/user/profile/5ac5d4a111be107e3ca05fdd?m_source=pinpai" target="_blank">Redbook</a>
+                        <a href="#" id="wechat-link">WeChat</a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 AI Trainer Portfolio. Designed with simplicity.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WeChat Modal -->
+    <div id="wechat-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img src="assert/code.jpg" alt="WeChat QR Code" class="qr-code">
+            <p>Scan to add WeChat</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
